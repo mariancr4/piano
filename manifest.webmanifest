@@ -1,0 +1,19 @@
+{
+  "name": "Pulso · Piano desde cero",
+  "short_name": "Pulso",
+  "description": "Curso de piano desde cero en 24 semanas: clases guiadas, partituras clásicas y práctica con tu piano.",
+  "lang": "es",
+  "start_url": "/#inicio",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F4F2F9",
+  "theme_color": "#2A1748",
+  "categories": ["education", "music"],
+  "icons": [
+    {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "/icon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}
